@@ -2,7 +2,7 @@
 name: Gabriela Castillo Avila
 pub-names:
 - Avila G
-degree: Bsc
+degree:
 role: Master student
 bio: 
 

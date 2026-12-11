@@ -2,7 +2,7 @@
 name: Kaige Guan
 pub-names:
 - Guan K
-degree: Bsc
+degree:
 role: Master student
 bio: 
 

@@ -2,7 +2,7 @@
 name: Sahar Soltani
 pub-names:
 - Soltani S
-degree: Bsc
+degree:
 role: Master student
 bio: 
 
